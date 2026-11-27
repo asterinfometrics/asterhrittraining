@@ -1,0 +1,206 @@
+/* ==========================================================================
+   BUTTON DESIGN SYSTEM (Structured Capsule & Segmented Icon Badges)
+   Matches Reference: Pill Capsules, Split/Segmented Badge Icons & Double Chevrons
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-weight: 700;
+  border-radius: var(--radius-full);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  gap: 0.55rem;
+  line-height: 1;
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Icon Bubble (Circular badge like the reference HOME, PLAY, and CLICK buttons) */
+.btn-icon-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+  color: inherit;
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+.btn-icon-bubble.left {
+  margin-left: -0.25rem;
+}
+
+.btn-icon-bubble.right {
+  margin-right: -0.25rem;
+}
+
+.btn:hover .btn-icon-bubble {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.08);
+}
+
+/* Segmented Badge pill inside the button (e.g. left badge / right action) */
+.btn-segmented-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Sizes */
+.btn-sm {
+  padding: 0.45rem 1.05rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+
+.btn-md {
+  padding: 0.65rem 1.45rem;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+}
+
+.btn-lg {
+  padding: 0.85rem 1.85rem;
+  font-size: 1.02rem;
+  letter-spacing: 0.02em;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Variants with reference design: Solid Pill, Inset Icon Bubble, Double Outline */
+.btn-primary {
+  background: rgb(0, 106, 78);
+  color: #FFFFFF;
+  border-color: rgb(0, 106, 78);
+}
+
+.btn-primary:hover {
+  background: #059669;
+  border-color: #059669;
+}
+
+.btn-secondary {
+  background: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+}
+
+.btn-secondary:hover {
+  background: var(--primary-light);
+  border-color: var(--primary-light);
+}
+
+.btn-accent {
+  background: rgb(0, 106, 78);
+  color: #FFFFFF;
+  border-color: rgb(0, 106, 78);
+}
+
+.btn-accent:hover {
+  background: #059669;
+  border-color: #059669;
+}
+
+/* Reference: DOWNLOAD / SUBSCRIBE Double border capsule */
+.btn-outline {
+  background: #FFFFFF;
+  border: 1.5px solid #A7F3D0;
+  color: #059669;
+}
+
+.btn-outline:hover {
+  border-color: rgb(0, 106, 78);
+  background: #ECFDF5;
+  color: #047857;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-main);
+}
+
+.btn-ghost:hover {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+/* Section Title Components */
+.section-header {
+  margin-bottom: 3.5rem;
+}
+
+.section-header.text-center {
+  text-align: center;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-header.text-left {
+  text-align: left;
+}
+
+.section-tag-wrapper {
+  margin-bottom: 0.875rem;
+}
+
+.section-main-title {
+  font-size: 2.35rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+.section-header.theme-light .section-main-title {
+  color: #ffffff;
+}
+
+.section-header.theme-light .section-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 768px) {
+  .section-header {
+    margin-bottom: 2.25rem;
+  }
+
+  .section-main-title {
+    font-size: 1.85rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-main-title {
+    font-size: 1.6rem;
+  }
+}

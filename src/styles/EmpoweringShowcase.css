@@ -1,0 +1,806 @@
+/* ==========================================================================
+   EMPOWERING SHOWCASE SECTION (COMPACT & SLEEK)
+   - Title: "Empowering Talent. Transforming Careers. Driving Excellence."
+   - Compact height, eliminating excessive empty vertical spacing.
+   - Pinned/interactive tab transitions on desktop with natural scroll and click.
+   - Responsive across 8 breakpoints: 320px, 375px, 430px, 768px, 1024px, 1280px, 1440px, 1920px
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+.empowering-section {
+  position: relative;
+  background-image: url(../assets/Images/Patterngrid.png);
+  /* Natural scroll distance */
+  min-height: 180vh;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  padding: 75px 5%;
+}
+
+.empowering-sticky-wrapper {
+  position: sticky;
+  top: 75px;
+  /* Clean gap below navbar */
+  height: calc(100vh - 85px);
+  max-height: 680px;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0 2.5rem 0;
+  /* Extra 2.5rem padding at bottom */
+  overflow: visible;
+  /* Prevents shadow or base clipping */
+}
+
+.empowering-container {
+  margin: 0 auto;
+  width: 100%;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   MAIN TOP HEADER: Compact & elegant
+   ========================================================================== */
+
+.empowering-header-row {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 1.25rem auto;
+}
+
+.empowering-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.75rem;
+  background: #F0F9FF;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #0369A1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.45rem;
+}
+
+.empowering-display-title {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  font-weight: 500;
+  color: #171C3B;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.empowering-display-title .highlight-text {
+  font-style: italic;
+  font-weight: 400;
+  color: #0284C7;
+  /* Brand Blue accent */
+}
+
+/* ==========================================================================
+   2-COLUMN SPLIT: LEFT CONTENT & RIGHT LAPTOP
+   ========================================================================== */
+
+.empowering-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+/* ==========================================================================
+   LEFT COLUMN: Stepper Tabs & Details (Compact)
+   ========================================================================== */
+
+.empowering-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.empowering-tabs-pills {
+  display: flex;
+  gap: 0.45rem;
+  background: #EDF2F7;
+  padding: 0.25rem;
+  border-radius: var(--radius-full);
+  width: fit-content;
+}
+
+.empowering-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748B;
+  background: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.empowering-tab-btn.active {
+  background: #FFFFFF;
+  color: #0F172A;
+  border-color: #E2E8F0;
+}
+
+.empowering-tab-btn:hover:not(.active) {
+  color: #0284C7;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.tab-number {
+  font-size: 0.7rem;
+  color: #0284C7;
+  font-weight: 800;
+}
+
+.step-content-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 1.35rem 1.65rem;
+}
+
+.step-tag-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.55rem;
+}
+
+.step-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #0284C7;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.step-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #64748B;
+  background: #F1F5F9;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-full);
+}
+
+.step-title {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: #171C3B;
+  line-height: 1.25;
+  margin-bottom: 0.45rem;
+}
+
+.step-description {
+  font-family: var(--font-family);
+  font-size: 0.88rem;
+  color: #555B70;
+  line-height: 1.5;
+  margin-bottom: 0.95rem;
+}
+
+.step-highlights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.15rem;
+}
+
+.step-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-family: var(--font-family);
+  font-size: 0.84rem;
+  color: #334155;
+  font-weight: 500;
+}
+
+.highlight-check {
+  color: #0284C7;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Reference Capsule CTA Button (Segmented Badge + Label + Inset Icon Bubble) */
+.step-cta-btn.step-cta-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: rgb(0, 106, 78);
+  color: #FFFFFF;
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.38rem 0.45rem 0.38rem 0.45rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  border: 1.5px solid rgb(0, 106, 78);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  width: fit-content;
+}
+
+.step-cta-capsule .step-btn-badge {
+  background: rgba(255, 255, 255, 0.22);
+  color: #FFFFFF;
+  padding: 0.32rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.step-cta-capsule .step-btn-text {
+  padding-left: 0.15rem;
+  padding-right: 0.25rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.step-cta-capsule .step-btn-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #059669;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.step-cta-btn.step-cta-capsule:hover {
+  background: #059669;
+  border-color: #059669;
+  transform: translateY(-2px);
+}
+
+.step-cta-btn.step-cta-capsule:hover .step-btn-bubble {
+  transform: translateX(2px) scale(1.05);
+}
+
+.scroll-hint-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-left: 0.2rem;
+}
+
+.scroll-dots {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.dot-pill {
+  width: 16px;
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: #CBD5E1;
+  transition: all 0.3s ease;
+}
+
+.dot-pill.active-dot {
+  width: 28px;
+  background: #0284C7;
+}
+
+.scroll-hint-text {
+  font-size: 0.74rem;
+  color: #94A3B8;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   RIGHT COLUMN: COMPACT LAPTOP DEVICE MOCKUP
+   ========================================================================== */
+
+.empowering-right-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.laptop-device {
+  width: 100%;
+  max-width: 520px;
+  position: relative;
+}
+
+/* Screen Bezel */
+.laptop-screen-bezel {
+  background: #1E293B;
+  border-radius: 14px 14px 4px 4px;
+  padding: 8px 8px 10px 8px;
+  border: 1.5px solid #334155;
+  position: relative;
+}
+
+.laptop-camera {
+  width: 5px;
+  height: 5px;
+  background: #475569;
+  border-radius: 50%;
+  margin: 0 auto 5px auto;
+}
+
+/* Screen Content - 295px height with balanced interior space */
+.laptop-screen-content {
+  background: #FFFFFF;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 295px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Browser Header inside laptop */
+.screen-browser-bar {
+  background: #F1F5F9;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.browser-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.b-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.b-dot.red {
+  background: #EF4444;
+}
+
+.b-dot.yellow {
+  background: #38BDF8;
+}
+
+.b-dot.green {
+  background: rgb(0, 106, 78)
+}
+
+.browser-address {
+  font-family: var(--font-family);
+  font-size: 0.65rem;
+  color: #64748B;
+  background: #FFFFFF;
+  padding: 2px 8px;
+  border-radius: 5px;
+  border: 1px solid #CBD5E1;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.browser-status {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #0284C7;
+}
+
+/* Inside Screen Viewport */
+.screen-inner-viewport {
+  flex-grow: 1;
+  padding: 0.75rem 0.95rem;
+  background: #F8FAFC;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.screen-layout-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.screen-top-banner {
+  background: linear-gradient(135deg, #1E3A8A 0%, #0F172A 100%);
+  color: #FFFFFF;
+  border-radius: 8px;
+  padding: 0.55rem 0.8rem;
+  flex-shrink: 0;
+}
+
+.screen-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #93C5FD;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 2px 5px;
+  border-radius: 4px;
+  margin-bottom: 0.2rem;
+  text-transform: uppercase;
+}
+
+.screen-hero-heading {
+  font-family: var(--font-family);
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.2;
+  margin-bottom: 0.1rem;
+}
+
+.screen-hero-subtext {
+  font-size: 0.65rem;
+  color: #CBD5E1;
+  line-height: 1.3;
+}
+
+/* Stats inside screen */
+.screen-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.screen-stat-box {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  padding: 0.3rem 0.35rem;
+  text-align: center;
+}
+
+.screen-stat-val {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #0284C7;
+  line-height: 1.1;
+}
+
+.screen-stat-lbl {
+  font-size: 0.58rem;
+  color: #64748B;
+  font-weight: 600;
+}
+
+/* Features checklist inside screen */
+.screen-features-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  flex-shrink: 0;
+}
+
+.screen-card-label {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: #475569;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.04em;
+}
+
+.screen-checklist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem 0.5rem;
+}
+
+.screen-check-row {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.64rem;
+  color: #334155;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.screen-check-icon {
+  color: rgb(0, 106, 78);
+  flex-shrink: 0;
+}
+
+/* Laptop Base (Keyboard Deck) */
+.laptop-base {
+  height: 10px;
+  background: linear-gradient(to bottom, #CBD5E1 0%, #94A3B8 100%);
+  border-radius: 0 0 12px 12px;
+  position: relative;
+}
+
+.laptop-notch {
+  width: 48px;
+  height: 3px;
+  background: #64748B;
+  border-radius: 0 0 3px 3px;
+  margin: 0 auto;
+}
+
+.laptop-base-shadow {
+  width: 88%;
+  height: 12px;
+  background: radial-gradient(ellipse at center, rgba(15, 23, 42, 0.22) 0%, transparent 70%);
+  margin: 3px auto 0 auto;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS (MATCHING 8 BREAKPOINTS)
+   ========================================================================== */
+
+/* 1. Mobile Small: 320px */
+@media (max-width: 374px) {
+  .empowering-section {
+    min-height: auto;
+  }
+
+  .empowering-sticky-wrapper {
+    position: relative;
+    top: 0;
+    height: auto;
+    min-height: auto;
+    padding: 2rem 0;
+  }
+
+  .empowering-container {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+  }
+
+  .empowering-display-title {
+    font-size: 1.65rem;
+    line-height: 1.2;
+  }
+
+  .empowering-split-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .empowering-tabs-pills {
+    width: 100%;
+    overflow-x: auto;
+    padding: 0.25rem;
+  }
+
+  .empowering-tab-btn {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+
+  .step-content-card {
+    padding: 1.15rem 0.95rem;
+    border-radius: 14px;
+  }
+
+  .step-title {
+    font-size: 1.3rem;
+  }
+
+  .laptop-screen-content {
+    height: 250px;
+  }
+
+  .screen-checklist {
+    grid-template-columns: 1fr;
+  }
+
+  .step-cta-btn.step-cta-capsule {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 0.78rem;
+  }
+}
+
+/* 2. Mobile: 375px */
+@media (min-width: 375px) and (max-width: 429px) {
+  .empowering-section {
+    min-height: auto;
+  }
+
+  .empowering-sticky-wrapper {
+    position: relative;
+    top: 0;
+    height: auto;
+    min-height: auto;
+    padding: 2.25rem 0;
+  }
+
+  .empowering-display-title {
+    font-size: 1.85rem;
+  }
+
+  .empowering-split-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .empowering-tabs-pills {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .step-content-card {
+    padding: 1.25rem 1.1rem;
+  }
+
+  .step-title {
+    font-size: 1.4rem;
+  }
+
+  .laptop-screen-content {
+    height: 265px;
+  }
+}
+
+/* 3. Mobile Large: 430px */
+@media (min-width: 430px) and (max-width: 767px) {
+  .empowering-section {
+    min-height: auto;
+  }
+
+  .empowering-sticky-wrapper {
+    position: relative;
+    top: 0;
+    height: auto;
+    min-height: auto;
+    padding: 2.5rem 0;
+  }
+
+  .empowering-display-title {
+    font-size: 2rem;
+  }
+
+  .empowering-split-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* 4. Tablet: 768px */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .empowering-section {
+    min-height: auto;
+  }
+
+  .empowering-sticky-wrapper {
+    position: relative;
+    top: 0;
+    height: auto;
+    min-height: auto;
+    padding: 2.75rem 0;
+  }
+
+  .empowering-display-title {
+    font-size: 2.2rem;
+  }
+
+  .empowering-split-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 580px;
+    margin: 0.75rem auto 0 auto;
+  }
+}
+
+/* 5. Laptop: 1024px */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .empowering-split-grid {
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2rem;
+  }
+
+  .empowering-display-title {
+    font-size: 2.15rem;
+  }
+
+  .laptop-device {
+    max-width: 480px;
+  }
+
+  .laptop-screen-content {
+    height: 275px;
+  }
+}
+
+/* 6. Desktop: 1280px */
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .empowering-display-title {
+    font-size: 2.25rem;
+  }
+}
+
+/* 7. Large Desktop: 1440px */
+@media (min-width: 1440px) and (max-width: 1919px) {
+
+  .empowering-display-title {
+    font-size: 2.45rem;
+  }
+
+  .laptop-device {
+    max-width: 540px;
+  }
+
+  .laptop-screen-content {
+    height: 300px;
+  }
+}
+
+/* 8. Extra Large: 1920px */
+@media (min-width: 1920px) {
+
+  .empowering-display-title {
+    font-size: 2.75rem;
+  }
+
+  .laptop-device {
+    max-width: 580px;
+  }
+
+  .laptop-screen-content {
+    height: 320px;
+  }
+
+  .step-title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .empowering-section {
+    min-height: auto !important;
+  }
+
+  .empowering-sticky-wrapper {
+    position: relative !important;
+  }
+
+  .step-content-card,
+  .screen-layout-card,
+  .empowering-tab-btn {
+    transition: none !important;
+    animation: none !important;
+  }
+}

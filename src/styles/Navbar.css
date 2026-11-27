@@ -1,0 +1,321 @@
+/* ==========================================================================
+   NAVBAR: Transparent Top Header & Floating Circular / Pill Island on Scroll
+   Matches Reference: Clean white rounded-capsule island, floating elevated in center,
+   with "Contact us" pill button + circular arrow bubble.
+   ========================================================================== */
+
+.navbar-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: transparent;
+  pointer-events: none;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  padding: 1rem 0;
+}
+
+.navbar-header.scrolled {
+  padding: 0.85rem 0;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Floating Island Container */
+.navbar-island {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.4rem 0.5rem;
+  background: transparent;
+  border-radius: var(--radius-full);
+  pointer-events: auto;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid transparent;
+}
+
+/* On Scroll: Transform into circular/rounded floating island (Matching uploaded image) */
+.navbar-header.scrolled .navbar-island,
+.navbar-island.floating-island {
+  max-width: 960px;
+  background: #FFFFFF;
+  border: 1.5px solid rgba(226, 230, 240, 0.95);
+  border-radius: var(--radius-full);
+  /* Circular pill ends */
+  padding: 0.5rem 0.85rem 0.5rem 1.35rem;
+  animation: islandDrop 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes islandDrop {
+  0% {
+    transform: translateY(-8px) scale(0.98);
+    opacity: 0.9;
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Logo */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.navbar-logo-img {
+  height: 42px;
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.navbar-logo:hover .navbar-logo-img {
+  transform: scale(1.02);
+}
+
+/* Desktop Navigation */
+.desktop-nav {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .desktop-nav {
+    display: block;
+  }
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 1.85rem;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-link {
+  position: relative;
+  font-family: var(--font-family);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #334155;
+  padding: 0.45rem 0.2rem;
+  transition: color 0.2s ease;
+  display: inline-block;
+}
+
+.nav-link:hover {
+  color: #0284C7;
+}
+
+.nav-link.active {
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.active-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  background: #10B981;
+  border-radius: 4px;
+}
+
+/* CTA and Mobile Toggle */
+.navbar-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Contact Us Pill Button with Circular Arrow Bubble (Matching uploaded image) */
+.nav-contact-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: rgb(0, 106, 78);
+  color: #FFFFFF;
+  padding: 0.35rem 0.45rem 0.35rem 1.15rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid #10B981;
+}
+
+.nav-contact-pill-btn .pill-text {
+  letter-spacing: 0.01em;
+  font-weight: 700;
+}
+
+.nav-contact-pill-btn .pill-circle-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #059669;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.2s ease;
+}
+
+.nav-contact-pill-btn:hover {
+  background: #059669;
+  border-color: #059669;
+  transform: translateY(-1.5px);
+}
+
+.nav-contact-pill-btn:hover .pill-circle-bubble {
+  transform: translate(1px, -1px) scale(1.06);
+}
+
+/* Unique Animated Staggered Hamburger Toggle */
+.mobile-toggle-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4.5px;
+  width: 42px;
+  height: 42px;
+  padding: 0 10px;
+  border-radius: 12px;
+  background: #F0F9FF;
+  border: 1.5px solid #BAE6FD;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.mobile-toggle-btn:hover {
+  background: #ECFDF5;
+  border-color: #10B981;
+}
+
+.hb-line {
+  display: block;
+  height: 2.2px;
+  border-radius: 999px;
+  background: rgb(0, 106, 78);
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hb-line-1 {
+  width: 20px;
+}
+
+.hb-line-2 {
+  width: 13px;
+  background: #0284C7;
+}
+
+.hb-line-3 {
+  width: 17px;
+}
+
+.mobile-toggle-btn.is-open {
+  background: rgb(0, 106, 78);
+  border-color: rgb(0, 106, 78);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(0, 106, 78, 0.18);
+  align-items: center;
+}
+
+.mobile-toggle-btn.is-open .hb-line {
+  background: #FFFFFF;
+  width: 18px;
+}
+
+.mobile-toggle-btn.is-open .hb-line-1 {
+  transform: translateY(6.7px) rotate(45deg);
+}
+
+.mobile-toggle-btn.is-open .hb-line-2 {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.mobile-toggle-btn.is-open .hb-line-3 {
+  transform: translateY(-6.7px) rotate(-45deg);
+}
+
+@media (min-width: 1024px) {
+  .mobile-toggle-btn {
+    display: none;
+  }
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  background: #FFFFFF;
+  border-radius: 20px;
+  margin: 0.75rem 1rem;
+  border: 1px solid #E2E8F0;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.mobile-drawer-inner {
+  padding: 1.25rem 1.5rem;
+}
+
+.mobile-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0.5rem;
+  font-family: var(--font-family);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #334155;
+  border-bottom: 1px solid #F1F5F9;
+  transition: color 0.2s ease;
+}
+
+.mobile-nav-link:hover {
+  color: #0284C7;
+}
+
+.drawer-arrow {
+  color: #94A3B8;
+}
+
+.mobile-cta-wrapper {
+  margin-top: 1.25rem;
+  padding-top: 0.5rem;
+}
+
+.nav-contact-pill-btn.mobile-pill {
+  width: 100%;
+  justify-content: center;
+  padding: 0.65rem 1.25rem;
+}

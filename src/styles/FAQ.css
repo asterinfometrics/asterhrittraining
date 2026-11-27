@@ -1,0 +1,387 @@
+/* ==========================================================================
+   FAQ SECTION — SPLIT EDITORIAL INTRO + MINIMALIST HAIRLINE ACCORDION
+   - Transparent background with Patterngrid.png overlay
+   - Typography: Bricolage Grotesque (Headings), Mona Sans (Body/Buttons)
+   - Strict Colors: Green (#10B981, #059669), Blue (#0284C7, #0C4A6E), White (#FFFFFF)
+   - 8 Responsive Breakpoints: 320px, 375px, 430px, 768px, 1024px, 1280px, 1440px, 1920px
+   ========================================================================== */
+
+.faq-section {
+  position: relative;
+  background-color: transparent;
+  overflow: hidden;
+  padding-top: 2.75rem;
+  padding-bottom: 3.5rem;
+}
+
+.faq-soft-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.faq-container {
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Split Layout */
+.faq-split-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.3fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Left Column */
+.faq-left-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.faq-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem;
+  background: #F0F9FF;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0369A1;
+  margin-bottom: 0.75rem;
+}
+
+.faq-tag-badge .tag-sparkle {
+  color: #0284C7;
+}
+
+.faq-display-heading {
+  font-family: var(--font-heading) !important;
+  font-size: 38px;
+  font-weight: 500;
+  color: #171C3B;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.75rem;
+}
+
+.faq-subheading {
+  font-family: var(--font-family);
+  font-size: 0.96rem;
+  color: #475569;
+  line-height: 1.55;
+  margin-bottom: 1.5rem;
+}
+
+/* Compact Advisor Box */
+.faq-advisor-box {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid #E2E8F0;
+  border-radius: 18px;
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.advisor-box-top {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.advisor-icon-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #F0F9FF;
+  border: 1px solid #BAE6FD;
+  color: #0284C7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.advisor-box-top strong {
+  display: block;
+  font-family: var(--font-heading) !important;
+  font-size: 1rem;
+  color: #0F172A;
+  line-height: 1.2;
+}
+
+.advisor-box-top span {
+  display: block;
+  font-family: var(--font-family);
+  font-size: 0.8rem;
+  color: #64748B;
+  margin-top: 2px;
+}
+
+.faq-advisor-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem;
+  width: 40%;
+  background: #10B981;
+  color: #FFFFFF;
+  padding: 0.4rem 0.45rem 0.4rem 1.1rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.faq-advisor-btn:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.faq-cta-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #059669;
+}
+
+/* Right Column: Minimalist Hairline Accordion */
+.faq-hairline-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #E2E8F0;
+}
+
+.faq-hairline-item {
+  border-bottom: 1px solid #E2E8F0;
+  border-left: 3px solid transparent;
+  transition: all 0.22s ease;
+}
+
+.faq-hairline-item.active {
+  border-left-color: #10B981;
+  background: rgba(236, 253, 245, 0.45);
+}
+
+.faq-question-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.05rem 1rem;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.faq-q-text {
+  font-family: var(--font-heading) !important;
+  font-size: 1.04rem;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.35;
+  transition: color 0.2s ease;
+}
+
+.faq-hairline-item.active .faq-q-text {
+  color: #059669;
+}
+
+.faq-toggle-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: #F0F9FF;
+  border: 1px solid #BAE6FD;
+  color: #0284C7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.faq-toggle-icon.is-open {
+  background: #10B981;
+  border-color: #10B981;
+  color: #FFFFFF;
+  transform: rotate(-90deg);
+}
+
+.faq-answer-collapse {
+  overflow: hidden;
+}
+
+.faq-answer-body {
+  padding: 0 1rem 1.15rem 1rem;
+}
+
+.faq-answer-body p {
+  font-family: var(--font-family);
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN: STRICT 8 BREAKPOINTS
+   1. Mobile Small: 320px
+   2. Mobile: 375px
+   3. Mobile Large: 430px
+   4. Tablet: 768px
+   5. Laptop: 1024px
+   6. Desktop: 1280px
+   7. Large Desktop: 1440px
+   8. Extra Large: 1920px
+   ========================================================================== */
+
+/* 1. Mobile Small (320px) */
+@media (max-width: 374px) {
+  .faq-section {
+    padding-top: 2rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .faq-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .faq-display-heading {
+    font-size: 26px;
+  }
+
+  .faq-q-text {
+    font-size: 0.94rem;
+  }
+}
+
+/* 2. Mobile Standard (375px - 429px) */
+@media (min-width: 375px) and (max-width: 429px) {
+  .faq-section {
+    padding-top: 2.25rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .faq-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 1.85rem;
+  }
+
+  .faq-display-heading {
+    font-size: 28px;
+  }
+}
+
+/* 3. Mobile Large (430px - 767px) */
+@media (min-width: 430px) and (max-width: 767px) {
+  .faq-section {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .faq-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .faq-display-heading {
+    font-size: 32px;
+  }
+}
+
+/* 4. Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .faq-display-heading {
+    font-size: 34px;
+  }
+}
+
+/* 5. Laptop (1024px - 1279px) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+
+  .faq-split-layout {
+    gap: 2.25rem;
+  }
+
+  .faq-display-heading {
+    font-size: 36px;
+  }
+}
+
+/* 6. Desktop (1280px - 1439px) */
+@media (min-width: 1280px) and (max-width: 1439px) {
+
+  .faq-display-heading {
+    font-size: 38px;
+  }
+}
+
+/* 7. Large Desktop (1440px - 1919px) */
+@media (min-width: 1440px) and (max-width: 1919px) {
+
+  .faq-display-heading {
+    font-size: 40px;
+  }
+
+  .faq-split-layout {
+    gap: 3.5rem;
+  }
+}
+
+/* 8. Extra Large Desktop (1920px+) */
+@media (min-width: 1920px) {
+
+  .faq-display-heading {
+    font-size: 44px;
+  }
+
+  .faq-split-layout {
+    gap: 4rem;
+  }
+}

@@ -1,0 +1,519 @@
+/* ==========================================================================
+   ABOUT SECTION: Simple, Clean Onfolk Style with Perfect Alignment & Large Image
+   Layout: Left Image, Right Concise Content
+   Responsive Breakpoints:
+   - Mobile Small: 320px
+   - Mobile: 375px
+   - Mobile Large: 430px
+   - Tablet: 768px
+   - Laptop: 1024px
+   - Desktop: 1280px
+   - Large Desktop: 1440px
+   - Extra Large: 1920px
+   ========================================================================== */
+
+.about-section {
+  position: relative;
+  background-color: #FFFFFF;
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+  overflow: hidden;
+}
+
+.about-soft-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 15% 35%, rgba(235, 245, 251, 0.6) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.about-container {
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  width: 100%;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* ==========================================================================
+   Two-Column Grid: Left Prominent Image, Right Content (Perfect Vertical Alignment)
+   ========================================================================== */
+
+.about-simple-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* ==========================================================================
+   LEFT SIDE: Tall, Prominent Image with Floating Micro Chips
+   ========================================================================== */
+
+.about-left-image-col {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0;
+  width: 100%;
+}
+
+.about-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+}
+
+.about-photo-card {
+  position: relative;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.about-photo {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Floating micro badges (Neatly pinned to image boundary) */
+.about-float-chip {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 0.65rem 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  z-index: 10;
+  line-height: 1.2;
+}
+
+.chip-top {
+  top: 25px;
+  left: -22px;
+}
+
+.chip-bottom {
+  bottom: 25px;
+  right: -20px;
+}
+
+.chip-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.teal-bg {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.purple-bg {
+  background: #F0F9FF;
+  color: #0284C7;
+}
+
+.about-float-chip strong {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #171C3B;
+  line-height: 1.15;
+}
+
+.about-float-chip span {
+  display: block;
+  font-size: 0.7rem;
+  color: #72778A;
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   RIGHT SIDE: Concise Content
+   ========================================================================== */
+
+.about-right-content-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding-left: 0.5rem;
+}
+
+.about-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.85rem;
+  background: #F0F9FF;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #0369A1;
+  margin-bottom: 1.15rem;
+}
+
+.tag-sparkle {
+  color: #0284C7;
+}
+
+.about-display-heading {
+  font-family: var(--font-heading);
+  font-size: 45px;
+  font-weight: 500;
+  color: #171C3B;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+
+.about-lead-text {
+  font-family: var(--font-family);
+  font-size: 1.05rem;
+  color: #555B70;
+  line-height: 1.65;
+  margin-bottom: 1.85rem;
+  max-width: 580px;
+  text-align: left;
+}
+
+/* Bullet Points List */
+.about-points-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  margin-bottom: 2.25rem;
+  width: 100%;
+}
+
+.about-point-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  text-align: left;
+}
+
+.point-icon-wrap {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.point-check {
+  color: #00A892;
+}
+
+.point-text {
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: #555B70;
+}
+
+.point-text strong {
+  color: #171C3B;
+  font-weight: 700;
+  margin-right: 0.4rem;
+}
+
+/* Action Buttons */
+.about-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   ========================================================================== */
+
+/* 1. Mobile Small: 320px */
+@media (max-width: 374px) {
+  .about-section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .about-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .about-simple-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about-left-image-col {
+    padding: 0;
+  }
+
+  .about-float-chip {
+    display: none;
+  }
+
+  .about-photo-card {
+    border-radius: 16px;
+  }
+
+  .about-photo {
+    height: 300px;
+  }
+
+  .about-right-content-col {
+    padding-left: 0;
+  }
+
+  .about-display-heading {
+    font-size: 1.95rem;
+    line-height: 1.18;
+  }
+
+  .about-lead-text {
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+
+  .point-text {
+    font-size: 0.84rem;
+  }
+
+  .about-action-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.65rem;
+  }
+
+  .about-action-buttons .onfolk-btn-black,
+  .about-action-buttons .onfolk-btn-ghost {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 0.88rem;
+  }
+}
+
+/* 2. Mobile: 375px */
+@media (min-width: 375px) and (max-width: 429px) {
+  .about-section {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .about-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .about-simple-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .about-left-image-col {
+    padding: 0;
+  }
+
+  .about-float-chip {
+    display: none;
+  }
+
+  .about-photo {
+    height: 340px;
+  }
+
+  .about-right-content-col {
+    padding-left: 0;
+  }
+
+  .about-display-heading {
+    font-size: 2.25rem;
+    line-height: 1.18;
+  }
+
+  .about-lead-text {
+    font-size: 0.94rem;
+    line-height: 1.55;
+  }
+
+  .point-text {
+    font-size: 0.88rem;
+  }
+
+  .about-action-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .about-action-buttons .onfolk-btn-black,
+  .about-action-buttons .onfolk-btn-ghost {
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+    font-size: 0.92rem;
+  }
+}
+
+/* 3. Mobile Large: 430px */
+@media (min-width: 430px) and (max-width: 767px) {
+  .about-section {
+    padding-top: 3.75rem;
+    padding-bottom: 3.75rem;
+  }
+
+  .about-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .about-simple-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-left-image-col {
+    padding: 0.5rem;
+  }
+
+  .chip-top {
+    top: 10px;
+    left: -10px;
+  }
+
+  .chip-bottom {
+    bottom: 10px;
+    right: -10px;
+  }
+
+  .about-photo {
+    height: 380px;
+  }
+
+  .about-right-content-col {
+    padding-left: 0;
+  }
+
+  .about-display-heading {
+    font-size: 2.5rem;
+  }
+
+  .about-action-buttons {
+    flex-direction: row;
+    gap: 0.85rem;
+  }
+}
+
+/* 4. Tablet: 768px */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .about-section {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .about-simple-grid {
+    grid-template-columns: 1fr;
+    gap: 3.25rem;
+  }
+
+  .about-image-wrapper {
+    max-width: 520px;
+  }
+
+  .about-photo {
+    height: 440px;
+  }
+
+  .about-right-content-col {
+    padding-left: 0;
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  .about-display-heading {
+    font-size: 45px;
+  }
+}
+
+/* 5. Laptop: 1024px */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .about-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  .about-simple-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 3.5rem;
+  }
+
+  .about-photo {
+    height: 480px;
+  }
+
+  .about-display-heading {
+    font-size: 45px;
+  }
+}
+
+/* 6. Desktop: 1280px */
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .about-section {
+    padding-top: 5.5rem;
+    padding-bottom: 5.5rem;
+  }
+
+  .about-simple-grid {
+    gap: 4rem;
+  }
+
+  .about-photo {
+    height: 520px;
+  }
+
+  .about-display-heading {
+    font-size: 45px;
+  }
+}
+
+/* 7. Large Desktop: 1440px */
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .about-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .about-photo {
+    height: 550px;
+  }
+
+  .about-display-heading {
+    font-size: 45px;
+  }
+}
+
+/* 8. Extra Large: 1920px */
+@media (min-width: 1920px) {
+  .about-section {
+    padding-top: 6.5rem;
+    padding-bottom: 6.5rem;
+  }
+
+  .about-photo {
+    height: 580px;
+  }
+
+  .about-display-heading {
+    font-size: 45px;
+  }
+}

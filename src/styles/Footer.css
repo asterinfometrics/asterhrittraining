@@ -1,0 +1,297 @@
+/* ==========================================================================
+   FOOTER SECTION — CLEAN LIGHT SAAS DESIGN
+   Matches Hero / Courses / FAQ Aesthetic:
+   - Crisp white surface with subtle top border
+   - Typography: Bricolage Grotesque (Headings), Mona Sans (Body/Links)
+   - Strict Colors: Green (#10B981, #059669), Blue (#0284C7, #0C4A6E), White (#FFFFFF)
+   - 8 Responsive Breakpoints: 320px, 375px, 430px, 768px, 1024px, 1280px, 1440px, 1920px
+   ========================================================================== */
+
+.footer-section {
+  background: transparent;
+  color: #475569;
+  padding-top: 3rem;
+  padding-bottom: 1.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-soft-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.footer-container {
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr 1.2fr;
+  gap: 2.25rem;
+  margin-bottom: 2.25rem;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.footer-logo-img {
+  height: 42px;
+  width: auto;
+  max-width: 170px;
+  object-fit: contain;
+  display: block;
+}
+
+.footer-about {
+  font-family: var(--font-family);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: #64748B;
+  margin-bottom: 1rem;
+}
+
+.footer-meta-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-family);
+  font-size: 0.8rem;
+  color: #059669;
+  font-weight: 600;
+}
+
+.meta-icon {
+  color: #10B981;
+  flex-shrink: 0;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.social-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.social-btn:hover {
+  background: #10B981;
+  border-color: #10B981;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* Headings & Lists */
+.footer-heading {
+  font-family: var(--font-heading) !important;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.9rem;
+}
+
+.footer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-list a {
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  color: #475569;
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+.footer-list a:hover {
+  color: #10B981;
+  transform: translateX(3px);
+}
+
+.footer-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.footer-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+.contact-list-icon {
+  color: #0284C7;
+  flex-shrink: 0;
+}
+
+/* Bottom Bar */
+.footer-bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid #E2E8F0;
+}
+
+.footer-copyright {
+  font-family: var(--font-family);
+  font-size: 0.8rem;
+  color: #64748B;
+}
+
+.scroll-top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgb(0, 106, 78);
+  color: #FFFFFF;
+  padding: 0.35rem 0.45rem 0.35rem 0.95rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.scroll-top-btn:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.scroll-top-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #059669;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN: STRICT 8 BREAKPOINTS
+   1. Mobile Small: 320px
+   2. Mobile: 375px
+   3. Mobile Large: 430px
+   4. Tablet: 768px
+   5. Laptop: 1024px
+   6. Desktop: 1280px
+   7. Large Desktop: 1440px
+   8. Extra Large: 1920px
+   ========================================================================== */
+
+/* 1. Mobile Small (320px) */
+@media (max-width: 374px) {
+  .footer-section {
+    padding-top: 2.25rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .footer-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* 2. Mobile Standard (375px - 429px) */
+@media (min-width: 375px) and (max-width: 429px) {
+  .footer-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* 3. Mobile Large (430px - 767px) */
+@media (min-width: 430px) and (max-width: 767px) {
+  .footer-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* 4. Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* 5. Laptop (1024px - 1279px) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+
+  .footer-grid {
+    gap: 1.75rem;
+  }
+}

@@ -1,0 +1,387 @@
+/* ==========================================================================
+   TRUST BANNER SECTION (Single-Line 3-Column Layout)
+   - Item 1: "Launch your HR career"
+   - Item 2: "Master 100% compliance" (Warm Ivory Card)
+   - Item 3: Auto-Moving "Industry HRMS Platforms" Marquee Panel
+   - No image. All 3 in a balanced single row on desktop/laptop.
+   - Responsive across 8 breakpoints: 320px, 375px, 430px, 768px, 1024px, 1280px, 1440px, 1920px
+   ========================================================================== */
+
+.trust-banner-section {
+  position: relative;
+  background-color: transparent;
+  padding-top: 1.75rem;
+  padding-bottom: 2.5rem;
+  overflow: hidden;
+}
+
+.trust-soft-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.trust-banner-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1320px;
+  margin: 0 auto;
+  width: 100%;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* ==========================================================================
+   SINGLE LINE 3-COLUMN ROW
+   ========================================================================== */
+
+.trust-single-line-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+/* Common Action Card Styles */
+.action-card {
+  border-radius: 18px;
+  padding: 1.25rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 145px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+/* Card 1: Launch your HR career (White) */
+.card-white {
+  background: #FFFFFF;
+  border: 1px solid rgba(226, 230, 240, 0.9);
+}
+
+.card-white:hover {
+  border-color: rgba(2, 132, 199, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Card 2: Master 100% compliance (Clean Mint/Emerald Accent Background) */
+.card-active-warm {
+  background: #F0FDF4;
+  border: 1.5px solid #BBF7D0;
+}
+
+.card-active-warm:hover {
+  border-color: rgb(0, 106, 78);
+  transform: translateY(-2px);
+}
+
+.action-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.card-kicker {
+  font-family: var(--font-family);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #64748B;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.warm-kicker {
+  color: #059669;
+}
+
+.card-badge-pill {
+  font-family: var(--font-family);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #2563EB;
+  background: #EFF6FF;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-full);
+}
+
+.action-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #0F172A;
+  line-height: 1.25;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.015em;
+}
+
+.action-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-family);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #0284C7;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: gap 0.2s ease, color 0.2s ease;
+  align-self: flex-start;
+}
+
+.action-card-link:hover {
+  color: #0369A1;
+  gap: 0.55rem;
+}
+
+/* ==========================================================================
+   ITEM 3: BRANDS SHOWCASE AUTO-MOVING PANEL
+   ========================================================================== */
+
+.brands-showcase-panel {
+  background: #FFFFFF;
+  border: 1px solid rgba(226, 230, 240, 0.9);
+  border-radius: 18px;
+  padding: 1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 145px;
+  min-width: 0;
+  /* Prevents overflow in grid cell */
+}
+
+.brands-panel-header {
+  margin-bottom: 0.65rem;
+}
+
+.brands-panel-label {
+  font-family: var(--font-family);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Slider Track Viewport with edge fades */
+.brands-slider-viewport {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 0.2rem 0;
+  mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
+}
+
+.brands-slider-track {
+  display: flex;
+  gap: 0.65rem;
+  width: max-content;
+}
+
+/* Continuous auto-move infinite marquee without stopping */
+.brands-auto-marquee {
+  animation: brandsAutoScroll 22s linear infinite;
+}
+
+@keyframes brandsAutoScroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Individual Brand Item Card */
+.brand-item-card {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 0.45rem 0.75rem;
+  min-width: 155px;
+  user-select: none;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.brand-item-card:hover {
+  background: #FFFFFF;
+  border-color: #CBD5E1;
+}
+
+.brand-logo-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-family: var(--font-family);
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #0F172A;
+  line-height: 1.15;
+}
+
+.brand-service {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-family: var(--font-family);
+  font-size: 0.64rem;
+  font-weight: 600;
+  color: #64748B;
+  margin-top: 1px;
+  white-space: nowrap;
+}
+
+.service-check-icon {
+  color: rgb(0, 106, 78)
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS (8 BREAKPOINTS)
+   ========================================================================== */
+
+/* 1. Mobile Small: 320px */
+@media (max-width: 374px) {
+  .trust-banner-section {
+    padding-top: 1.25rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .trust-banner-container {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+  }
+
+  .trust-single-line-row {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .action-card {
+    padding: 1.1rem 1rem;
+    min-height: auto;
+  }
+
+  .action-card-title {
+    font-size: 1.15rem;
+  }
+}
+
+/* 2. Mobile: 375px */
+@media (min-width: 375px) and (max-width: 429px) {
+  .trust-single-line-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .action-card {
+    padding: 1.2rem 1.15rem;
+  }
+}
+
+/* 3. Mobile Large: 430px */
+@media (min-width: 430px) and (max-width: 767px) {
+  .trust-single-line-row {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+}
+
+/* 4. Tablet: 768px */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .trust-single-line-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.15rem;
+  }
+
+  .brands-showcase-panel {
+    grid-column: span 2;
+  }
+}
+
+/* 5. Laptop: 1024px */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .trust-single-line-row {
+    grid-template-columns: 1fr 1fr 1.35fr;
+    gap: 1.15rem;
+  }
+
+  .action-card-title {
+    font-size: 1.25rem;
+  }
+}
+
+/* 6. Desktop: 1280px */
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .trust-single-line-row {
+    grid-template-columns: 1fr 1fr 1.4fr;
+    gap: 1.25rem;
+  }
+}
+
+/* 7. Large Desktop: 1440px */
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .trust-banner-container {
+    max-width: 1380px;
+  }
+
+  .trust-single-line-row {
+    grid-template-columns: 1fr 1fr 1.45fr;
+    gap: 1.5rem;
+  }
+}
+
+/* 8. Extra Large: 1920px */
+@media (min-width: 1920px) {
+  .trust-banner-container {
+    max-width: 1540px;
+  }
+
+  .trust-single-line-row {
+    grid-template-columns: 1fr 1fr 1.5fr;
+    gap: 1.75rem;
+  }
+
+  .action-card-title {
+    font-size: 1.45rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .brands-slider-track,
+  .brand-item-card,
+  .action-card {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,415 @@
+.programs-section {
+  position: relative;
+  background-color: transparent;
+  overflow: hidden;
+  padding-top: 2.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.programs-soft-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.programs-container {
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Header */
+.programs-header-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.programs-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem;
+  background: #F0F9FF;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0369A1;
+  margin-bottom: 0.65rem;
+}
+
+.programs-tag-badge .tag-sparkle {
+  color: #0284C7;
+}
+
+.programs-display-heading {
+  font-family: var(--font-heading) !important;
+  font-size: 40px;
+  font-weight: 500;
+  color: #171C3B;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.65rem;
+  text-align: center;
+}
+
+.programs-subheading {
+  font-family: var(--font-family);
+  font-size: 0.98rem;
+  color: #475569;
+  line-height: 1.5;
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   4-STEP CONNECTED PROCESS FLOW
+   ========================================================================== */
+
+.hiw-steps-wrapper {
+  position: relative;
+  margin-bottom: 2.25rem;
+}
+
+.hiw-connector-line {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .hiw-connector-line {
+    display: block;
+    position: absolute;
+    top: 42px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(90deg, #BAE6FD 0%, #10B981 50%, #BAE6FD 100%);
+    z-index: 0;
+  }
+}
+
+.hiw-steps-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.15rem;
+  align-items: stretch;
+}
+
+.hiw-step-card {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 1.35rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hiw-step-card:hover {
+  border-color: #10B981;
+  transform: translateY(-5px);
+}
+
+.hiw-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.hiw-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #F0F9FF;
+  color: #0284C7;
+  border: 2px solid #BAE6FD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.hiw-step-card:hover .hiw-icon-circle {
+  background: #10B981;
+  color: #FFFFFF;
+  border-color: #10B981;
+}
+
+.hiw-step-number {
+  font-family: var(--font-family);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #059669;
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  padding: 0.24rem 0.65rem;
+  border-radius: var(--radius-full);
+}
+
+.hiw-step-title {
+  font-family: var(--font-heading) !important;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.25;
+  margin-bottom: 0.5rem;
+}
+
+.hiw-step-desc {
+  font-family: var(--font-family);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: #475569;
+  margin-bottom: 1rem;
+  flex-grow: 1;
+}
+
+.hiw-step-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #0C4A6E;
+  width: fit-content;
+}
+
+.hiw-pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10B981;
+  flex-shrink: 0;
+}
+
+/* Bottom Centered CTA */
+.hiw-bottom-cta {
+  display: flex;
+  justify-content: center;
+}
+
+.hiw-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: #10B981;
+  color: #FFFFFF;
+  padding: 0.4rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.88rem;
+  font-weight: 700;
+  border: 1.5px solid #10B981;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+
+.hiw-btn-badge {
+  background: rgba(255, 255, 255, 0.22);
+  color: #FFFFFF;
+  padding: 0.32rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.hiw-btn-label {
+  padding: 0 0.15rem;
+  font-weight: 700;
+}
+
+.hiw-btn-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #059669;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.hiw-cta-btn:hover {
+  background: #059669;
+  border-color: #059669;
+  transform: translateY(-2px);
+}
+
+.hiw-cta-btn:hover .hiw-btn-bubble {
+  transform: translateX(3px) scale(1.05);
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN: STRICT 8 BREAKPOINTS
+   1. Mobile Small: 320px
+   2. Mobile: 375px
+   3. Mobile Large: 430px
+   4. Tablet: 768px
+   5. Laptop: 1024px
+   6. Desktop: 1280px
+   7. Large Desktop: 1440px
+   8. Extra Large: 1920px
+   ========================================================================== */
+
+/* 1. Mobile Small (320px) */
+@media (max-width: 374px) {
+  .programs-section {
+    padding-top: 2rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .programs-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .programs-display-heading {
+    font-size: 26px;
+  }
+
+  .hiw-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .hiw-step-card {
+    padding: 1.15rem 1rem;
+    border-radius: 16px;
+  }
+}
+
+/* 2. Mobile Standard (375px - 429px) */
+@media (min-width: 375px) and (max-width: 429px) {
+  .programs-section {
+    padding-top: 2.25rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .programs-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .programs-display-heading {
+    font-size: 28px;
+  }
+
+  .hiw-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* 3. Mobile Large (430px - 767px) */
+@media (min-width: 430px) and (max-width: 767px) {
+  .programs-section {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .programs-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .programs-display-heading {
+    font-size: 32px;
+  }
+
+  .hiw-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+  }
+}
+
+/* 4. Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .programs-display-heading {
+    font-size: 34px;
+  }
+
+  .hiw-steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.15rem;
+  }
+}
+
+/* 5. Laptop (1024px - 1279px) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+
+
+  .programs-display-heading {
+    font-size: 38px;
+  }
+
+  .hiw-steps-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+}
+
+/* 6. Desktop (1280px - 1439px) */
+@media (min-width: 1280px) and (max-width: 1439px) {
+
+
+  .programs-display-heading {
+    font-size: 40px;
+  }
+}
+
+/* 7. Large Desktop (1440px - 1919px) */
+@media (min-width: 1440px) and (max-width: 1919px) {
+
+
+  .programs-display-heading {
+    font-size: 42px;
+  }
+
+  .hiw-steps-grid {
+    gap: 1.35rem;
+  }
+}
+
+/* 8. Extra Large Desktop (1920px+) */
+@media (min-width: 1920px) {
+
+
+  .programs-display-heading {
+    font-size: 45px;
+  }
+
+  .hiw-steps-grid {
+    gap: 1.65rem;
+  }
+
+  .hiw-step-card {
+    padding: 1.65rem 1.5rem;
+  }
+}
