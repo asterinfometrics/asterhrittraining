@@ -11,7 +11,7 @@ const navLinks = [
   { name: 'Contact', href: '#contact' },
 ];
 
-const Navbar = () => {
+const Navbar = ({ currentPage = 'home', onNavigate }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
@@ -44,6 +44,18 @@ const Navbar = () => {
   const handleLinkClick = (e, href) => {
     e.preventDefault();
     setMobileMenuOpen(false);
+    if (href === '#about') {
+      if (onNavigate) onNavigate('about');
+      return;
+    }
+    if (href === '#contact') {
+      if (onNavigate) onNavigate('contact');
+      return;
+    }
+    if (currentPage !== 'home' && onNavigate) {
+      onNavigate('home', href);
+      return;
+    }
     const targetElement = document.querySelector(href);
     if (targetElement) {
       const navOffset = 95;
@@ -70,7 +82,13 @@ const Navbar = () => {
           <nav className="desktop-nav">
             <ul className="nav-list">
               {navLinks.map((link) => {
-                const isActive = activeSection === link.href.substring(1);
+                const sectionId = link.href.substring(1);
+                const isActive =
+                  currentPage === 'about'
+                    ? sectionId === 'about'
+                    : currentPage === 'contact'
+                      ? sectionId === 'contact'
+                      : sectionId === 'home';
                 return (
                   <li key={link.name} className="nav-item">
                     <a

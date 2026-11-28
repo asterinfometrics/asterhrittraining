@@ -1,0 +1,360 @@
+/* ==========================================================================
+   CONTACT PAGE — 2-COLUMN SPLIT HERO + FLOATING MICRO-CARDS (PROJECT THEME)
+   ========================================================================== */
+
+.contact-page-main {
+  padding-top: var(--nav-height);
+}
+
+.cp-hero-section {
+  position: relative;
+  background: transparent;
+  overflow: hidden;
+  padding-top: 2.75rem;
+  padding-bottom: 2.5rem;
+}
+
+.cp-soft-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cp-container {
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* 2-Column Split */
+.cp-hero-split {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.cp-hero-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.cp-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem;
+  background: #F0F9FF;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0369A1;
+  margin-bottom: 0.75rem;
+}
+
+.cp-tag-badge .tag-sparkle {
+  color: #0284C7;
+}
+
+.cp-hero-title {
+  font-family: var(--font-heading) !important;
+  font-size: 44px;
+  font-weight: 500;
+  color: #171C3B;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.85rem;
+}
+
+.cp-hero-subtitle {
+  font-family: var(--font-family);
+  font-size: 1rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  max-width: 500px;
+}
+
+/* Dual Pill CTAs */
+.cp-cta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.cp-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: rgb(0, 106, 78);
+  color: #FFFFFF;
+  padding: 0.42rem 0.48rem 0.42rem 1.15rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.cp-btn-primary:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.cp-btn-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #059669;
+}
+
+.cp-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: #FFFFFF;
+  color: #0C4A6E;
+  border: 1.5px solid #CBD5E1;
+  padding: 0.62rem 1.2rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.cp-btn-outline:hover {
+  border-color: #0284C7;
+  background: #F0F9FF;
+  color: #0284C7;
+}
+
+/* Right Visual Stage + Floating Cards */
+.cp-visual-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.cp-hero-img {
+  width: 100%;
+  max-width: 390px;
+  height: auto;
+  border-radius: 22px;
+  display: block;
+}
+
+.cp-float-card {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 0.85rem 1rem;
+  max-width: 220px;
+  z-index: 3;
+}
+
+.cp-float-left {
+  bottom: 0.75rem;
+  left: 0;
+}
+
+.cp-float-right {
+  top: 1rem;
+  right: 0;
+}
+
+.cp-float-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-family);
+  font-size: 0.74rem;
+  color: #334155;
+  margin-bottom: 0.55rem;
+}
+
+.cp-float-user {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.55rem;
+}
+
+.cp-float-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ECFDF5;
+  color: rgb(0, 106, 78);
+  font-family: var(--font-heading) !important;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cp-float-user strong {
+  display: block;
+  font-family: var(--font-heading) !important;
+  font-size: 0.82rem;
+  color: #0F172A;
+  line-height: 1.2;
+}
+
+.cp-float-user span {
+  display: block;
+  font-family: var(--font-family);
+  font-size: 0.7rem;
+  color: #0284C7;
+  font-weight: 600;
+}
+
+.cp-float-status {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-family);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #059669;
+  padding-top: 0.45rem;
+  border-top: 1px solid #F1F5F9;
+}
+
+.cp-float-stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 0.4rem;
+}
+
+.cp-float-quote {
+  font-family: var(--font-family);
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: #334155;
+  margin-bottom: 0.4rem;
+}
+
+.cp-float-author {
+  font-family: var(--font-family);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #0284C7;
+}
+
+/* 8 Responsive Breakpoints */
+@media (max-width: 374px) {
+  .cp-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .cp-hero-split {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cp-hero-title {
+    font-size: 28px;
+  }
+
+  .cp-float-card {
+    display: none;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 429px) {
+  .cp-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .cp-hero-split {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .cp-hero-title {
+    font-size: 30px;
+  }
+
+  .cp-float-card {
+    display: none;
+  }
+}
+
+@media (min-width: 430px) and (max-width: 767px) {
+  .cp-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .cp-hero-split {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .cp-hero-title {
+    font-size: 34px;
+  }
+
+  .cp-float-card {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .cp-hero-split {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .cp-hero-title {
+    font-size: 38px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .cp-hero-title {
+    font-size: 40px;
+  }
+}
+
+
+
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .cp-hero-title {
+    font-size: 48px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .cp-hero-title {
+    font-size: 52px;
+  }
+}

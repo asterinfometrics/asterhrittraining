@@ -1,0 +1,714 @@
+/* ==========================================================================
+   ABOUT PAGE — MATCHES HOME PAGE TYPOGRAPHY, THEME, PADDING & WIDTH
+   - Fonts: Bricolage Grotesque (Headings), Mona Sans (Body/Buttons)
+   - Colors: Green (rgb(0, 106, 78) / #10B981 / #059669), Blue (#0284C7 / #0C4A6E), White (#FFFFFF)
+   - 8 Responsive Breakpoints: 320px, 375px, 430px, 768px, 1024px, 1280px, 1440px, 1920px (max-width: 1400px)
+   ========================================================================== */
+
+.about-page-main {
+  padding-top: var(--nav-height);
+}
+
+.ap-section {
+  position: relative;
+  background: transparent;
+  overflow: hidden;
+}
+
+.about-hero-section {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.who-we-are-section,
+.mission-vision-section,
+.why-choose-about-section,
+.training-approach-section,
+.different-training-section,
+.about-final-cta-section {
+  position: relative;
+}
+
+.ap-soft-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ap-container {
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Shared Typography & Badges */
+.ap-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.8rem;
+  background: #F0F9FF;
+  border: 1px solid rgba(2, 132, 199, 0.25);
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0369A1;
+  margin-bottom: 0.75rem;
+}
+
+.ap-tag-badge .tag-sparkle {
+  color: #0284C7;
+}
+
+.ap-hero-content {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.ap-hero-title {
+  font-family: var(--font-heading) !important;
+  font-size: 45px;
+  font-weight: 500;
+  color: #171C3B;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.85rem;
+}
+
+.ap-hero-subtitle {
+  font-family: var(--font-family);
+  font-size: 1.02rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 1.75rem;
+}
+
+.ap-stats-strip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ap-stat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.5px solid #E2E8F0;
+  border-radius: var(--radius-full);
+  padding: 0.5rem 1.15rem;
+}
+
+.ap-stat-pill strong {
+  font-family: var(--font-heading) !important;
+  font-size: 1.05rem;
+  color: rgb(0, 106, 78);
+}
+
+.ap-stat-pill span {
+  font-family: var(--font-family);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.ap-header-center {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.ap-section-heading {
+  font-family: var(--font-heading) !important;
+  font-size: 38px;
+  font-weight: 500;
+  color: #171C3B;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.ap-section-heading.left {
+  text-align: left;
+}
+
+.ap-body-text {
+  font-family: var(--font-family);
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 0.85rem;
+}
+
+/* 02. Who We Are */
+.ap-who-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.ap-who-image-wrap {
+  overflow: hidden;
+}
+
+.ap-who-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.ap-who-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.ap-check-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-family);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.ap-check-icon {
+  color: #10B981;
+  flex-shrink: 0;
+}
+
+/* 03. Mission & Vision — 4-Circle Connected Ring Diagram */
+.ap-rings-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  justify-items: center;
+  position: relative;
+}
+
+.ap-ring-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Horizontal connector bar between rings on desktop */
+@media (min-width: 1024px) {
+  .ap-ring-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: -1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1.5rem;
+    height: 8px;
+    background: currentColor;
+    z-index: 0;
+  }
+}
+
+.ap-ring-circle {
+  width: 225px;
+  height: 225px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 10px solid currentColor;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.25rem;
+  transition: transform 0.25s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.ap-ring-circle:hover {
+  transform: translateY(-4px) scale(1.03);
+}
+
+.ring-green-deep {
+  color: rgb(0, 106, 78);
+}
+
+.ring-blue {
+  color: #0284C7;
+}
+
+.ring-green {
+  color: #10B981;
+}
+
+.ring-navy {
+  color: #0C4A6E;
+}
+
+.ap-ring-icon {
+  margin-bottom: 0.45rem;
+  flex-shrink: 0;
+}
+
+.ap-ring-title {
+  font-family: var(--font-heading) !important;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.3rem;
+}
+
+.ap-ring-desc {
+  font-family: var(--font-family);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: #475569;
+}
+
+@media (max-width: 1023px) {
+  .ap-rings-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .ap-ring-circle {
+    width: 200px;
+    height: 200px;
+    border-width: 8px;
+  }
+}
+
+@media (max-width: 520px) {
+  .ap-rings-row {
+    grid-template-columns: 1fr;
+  }
+
+  .ap-ring-circle {
+    width: 215px;
+    height: 215px;
+  }
+}
+
+.ap-mv-card {
+  border-radius: 22px;
+  padding: 1.85rem;
+  border: 1.5px solid #E2E8F0;
+}
+
+.ap-mission-card {
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.ap-vision-card {
+  background: linear-gradient(145deg, #0C4A6E 0%, #082F49 100%);
+  border-color: #0C4A6E;
+  color: #FFFFFF;
+}
+
+.ap-mv-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: #ECFDF5;
+  color: rgb(0, 106, 78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.ap-mv-icon.blue {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34D399;
+}
+
+.ap-mv-title {
+  font-family: var(--font-heading) !important;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.ap-mission-card .ap-mv-title {
+  color: #0F172A;
+}
+
+.ap-vision-card .ap-mv-title {
+  color: #FFFFFF;
+}
+
+.ap-mv-text-light {
+  font-family: var(--font-family);
+  font-size: 0.95rem;
+  color: #E0F2FE;
+  line-height: 1.6;
+}
+
+/* 04. Why Choose */
+.ap-why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.15rem;
+}
+
+.ap-why-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.5px solid #E2E8F0;
+  border-radius: 18px;
+  padding: 1.35rem;
+  transition: all 0.25s ease;
+}
+
+.ap-why-card:hover {
+  border-color: #10B981;
+  transform: translateY(-4px);
+}
+
+.ap-why-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #F0F9FF;
+  color: #0284C7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.85rem;
+}
+
+.ap-why-title {
+  font-family: var(--font-heading) !important;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.45rem;
+}
+
+.ap-why-desc {
+  font-family: var(--font-family);
+  font-size: 0.84rem;
+  color: #475569;
+  line-height: 1.55;
+}
+
+/* 05. Our Training Approach */
+.ap-approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.ap-approach-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.5px solid #E2E8F0;
+  border-radius: 18px;
+  padding: 1.45rem;
+}
+
+.ap-approach-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+}
+
+.ap-step-num {
+  font-family: var(--font-family);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #059669;
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  padding: 0.22rem 0.6rem;
+  border-radius: var(--radius-full);
+}
+
+.ap-approach-icon {
+  color: #0284C7;
+}
+
+.ap-approach-title {
+  font-family: var(--font-heading) !important;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.45rem;
+}
+
+.ap-approach-desc {
+  font-family: var(--font-family);
+  font-size: 0.86rem;
+  color: #475569;
+  line-height: 1.55;
+}
+
+/* 06. What Makes Our Training Different */
+.ap-diff-box {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2rem;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.5px solid #E2E8F0;
+  border-radius: 22px;
+  padding: 2rem;
+}
+
+.ap-diff-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.ap-diff-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-family: var(--font-family);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #1E293B;
+}
+
+.ap-diff-check {
+  color: #10B981;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* 07. Final CTA */
+.ap-final-cta-card {
+  background: linear-gradient(145deg, #0C4A6E 0%, #082F49 100%);
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.ap-cta-title {
+  font-family: var(--font-heading) !important;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 0.6rem;
+}
+
+.ap-cta-desc {
+  font-family: var(--font-family);
+  font-size: 0.96rem;
+  color: #E0F2FE;
+  margin-bottom: 1.5rem;
+}
+
+.ap-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: rgb(0, 106, 78);
+  color: #FFFFFF;
+  padding: 0.42rem 0.5rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.ap-cta-btn:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.ap-cta-badge {
+  background: rgba(255, 255, 255, 0.22);
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.ap-cta-bubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #059669;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (8 BREAKPOINTS)
+   ========================================================================== */
+
+/* 1. Small Mobile (320px) */
+@media (max-width: 374px) {
+  .ap-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .ap-hero-title {
+    font-size: 28px;
+  }
+
+  .ap-section-heading {
+    font-size: 24px;
+  }
+
+  .ap-who-grid,
+  .ap-mv-grid,
+  .ap-why-grid,
+  .ap-approach-grid,
+  .ap-diff-box {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .ap-cta-title {
+    font-size: 1.45rem;
+  }
+}
+
+/* 2. Mobile (375px - 429px) */
+@media (min-width: 375px) and (max-width: 429px) {
+  .ap-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .ap-hero-title {
+    font-size: 30px;
+  }
+
+  .ap-section-heading {
+    font-size: 26px;
+  }
+
+  .ap-who-grid,
+  .ap-mv-grid,
+  .ap-why-grid,
+  .ap-approach-grid,
+  .ap-diff-box {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+}
+
+/* 3. Large Mobile (430px - 767px) */
+@media (min-width: 430px) and (max-width: 767px) {
+  .ap-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .ap-hero-title {
+    font-size: 34px;
+  }
+
+  .ap-section-heading {
+    font-size: 30px;
+  }
+
+  .ap-who-grid,
+  .ap-mv-grid,
+  .ap-why-grid,
+  .ap-approach-grid,
+  .ap-diff-box {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* 4. Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .ap-hero-title {
+    font-size: 38px;
+  }
+
+  .ap-section-heading {
+    font-size: 32px;
+  }
+
+  .ap-who-grid,
+  .ap-diff-box {
+    grid-template-columns: 1fr;
+  }
+
+  .ap-mv-grid,
+  .ap-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ap-approach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 5. Laptop (1024px - 1279px) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .ap-hero-title {
+    font-size: 42px;
+  }
+
+  .ap-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 6. Desktop (1280px - 1439px) */
+
+
+/* 7. Large Desktop (1440px - 1919px) */
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .ap-hero-title {
+    font-size: 48px;
+  }
+}
+
+/* 8. Extra Large (1920px+) */
+@media (min-width: 1920px) {
+  .ap-hero-title {
+    font-size: 52px;
+  }
+}
+
+/* Section Vertical Breathing Room */
+.ap-section {
+  padding-top: 2.5rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+.about-hero-section {
+  padding-top: 3rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+/* Section Vertical Breathing Room */
+.ap-section {
+  padding-top: 2.5rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+.about-hero-section {
+  padding-top: 3rem !important;
+  padding-bottom: 2.5rem !important;
+}
